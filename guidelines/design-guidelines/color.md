@@ -24,6 +24,17 @@ a new meaning.
 Focused inputs looked invalid and a warning banner looked like selected UI
 ("our red looks like it's an error").
 
+## The normal case is neutral; color marks the exceptions
+
+**SHOULD** · 2026-12 · mobile app
+
+In lists and overviews, items in their normal state have no color. Color marks
+what needs attention: amber when something is due, red when something is
+wrong. Words or shapes tell the other states apart.
+
+**Why:** a design that gave every state its own color was rejected ("the
+colors make it confusing"). When everything has a color, nothing stands out.
+
 ## The brand color is never decoration
 
 **MUST** · 2026-10 · dashboard apps, company website (4 sources)

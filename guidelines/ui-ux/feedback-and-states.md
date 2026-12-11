@@ -35,6 +35,17 @@ answers within about 400 ms, and an action that waits for a round trip it
 almost never needs feels slow. The user's own "quick actions happen at
 once" rule below is the same idea for dialogs.
 
+## The result and the new state arrive together
+
+**SHOULD** · 2026-12 · mobile app
+
+When an action finishes, load the new state before ending the busy look, and
+show both with the message in one step. A surface that closes keeps its
+content until it is gone.
+
+**Why:** otherwise the old state comes back for a moment, and the success
+message stands next to a button or status that contradicts it.
+
 ## Show what was there last time, never a default that flips
 
 **SHOULD** · 2026-11 · established UX law
