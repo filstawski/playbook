@@ -1,19 +1,33 @@
 # Motion
 
 Motion has its own skill with the full rules, tokens, code and verification:
-[website-motion](../../skills/website/website-motion/SKILL.md). These are
-the rules an agent must know even without opening it.
+[website-motion](../../skills/website/website-motion/SKILL.md). What differs
+on phones and in terminals is in
+[app-mobile-ui](../../skills/app-mobile-ui/SKILL.md) and
+[cli-terminal-ui](../../skills/cli-terminal-ui/SKILL.md). These are the rules
+an agent must know even without opening them.
 
 ## Nothing teleports
 
-**MUST** · 2026-09 → 2026-11 · every UI project (10+ sources)
+**MUST** · 2026-09 → 2026-12 · every UI project (10+ sources)
 
 Everything that appears, disappears, resizes, swaps or moves gets there
-continuously. Fix it once, in the shared primitive.
+continuously. Fix it once, in the shared primitive. The same holds for demos
+and previews, for phone apps and for terminals.
 
 **Why:** it is the user's most repeated UI complaint across projects ("the
 invalid state just teleports in"). An unanimated change reads as broken next
 to the rest of the UI, and per-screen fixes kept regressing.
+
+## What touches, fuses
+
+**MUST** · 2026-12 · web pages, mobile app
+
+When one shape runs into another, the two really meet and melt together.
+Nothing stops just short of its target and fades out.
+
+**Why:** a shape that "just gets close and then disappears" looked ugly to the
+user, who asked for "a fusion/morph of what touches".
 
 ## Dashboards are about 30% quieter than websites
 
