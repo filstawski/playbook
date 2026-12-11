@@ -1,8 +1,24 @@
 # Open questions
 
-No questions are open right now. New ones go at the top of this file, each
-with its evidence and a leaning, and stay out of the guidelines and skills
-as rules until they are decided.
+New questions go at the top of this file, each with its evidence and a
+leaning, and stay out of the guidelines and skills as rules until they are
+decided.
+
+## Open
+
+### 34. Short lists of rules, or long references with code? (noted 2026-12-11)
+
+**Question.** Should new skills be short lists of rules? [CONCEPT](CONCEPT.md#length)
+and [skills/README](skills/README.md#writing-skills-for-this-playbook) ask for
+long ones with full code.
+
+**Evidence.** For [app-mobile-ui](skills/app-mobile-ui/SKILL.md) and
+[cli-terminal-ui](skills/cli-terminal-ui/SKILL.md), the user asked to "keep it
+general and prefer writing rules instead of bloating the skill". Both are
+written that way.
+
+**Leaning.** Rules only where the practice works in any stack. Full code where
+the code is the practice, such as base classes and patterns.
 
 ## Decided 2026-11-13
 

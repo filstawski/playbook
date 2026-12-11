@@ -49,6 +49,12 @@ The `git/` domain gained `git-pull-requests` (now 3 skills).
 - **[same-import-upgrade-path](same-import-upgrade-path/SKILL.md)** — shape
   a deliberately minimal implementation's public API like the known "real"
   backing you'll swap in later, so the upgrade is a same-import swap.
+- **[app-mobile-ui](app-mobile-ui/SKILL.md)** — phone apps with their own
+  look and the phone's behaviour: demo first, one main action per screen, calm
+  colour, motion a finger can hold, platform duties, checks on a device.
+- **[cli-terminal-ui](cli-terminal-ui/SKILL.md)** — command-line tools for two
+  readers: plain output for programs; questions, live views and results for
+  people.
 - **[extract-reusable-primitives](extract-reusable-primitives/SKILL.md)** —
   hunt for reusable practices — near-duplicate
   functions/methods/classes/hooks/components, repeated parameter
@@ -106,6 +112,8 @@ the same shape as `api/`.)
 | [marketing-seo-audit](marketing/marketing-seo-audit/SKILL.md) | marketing | marketing |
 | [deploy-preview-with-deployer](deploy/deploy-preview-with-deployer/SKILL.md) | deploy | deployment |
 | [deploy-docker-compose-vps](deploy/deploy-docker-compose-vps/SKILL.md) | deploy | deployment |
+| [app-mobile-ui](app-mobile-ui/SKILL.md) | (ungrouped) | frontend |
+| [cli-terminal-ui](cli-terminal-ui/SKILL.md) | (ungrouped) | frontend |
 | [same-import-upgrade-path](same-import-upgrade-path/SKILL.md) | (ungrouped) | architecture |
 | [extract-reusable-primitives](extract-reusable-primitives/SKILL.md) | (ungrouped) | architecture |
 | [code-polish](code-polish/SKILL.md) | (ungrouped) | ai-collaboration |
@@ -160,7 +168,8 @@ with a lockfile, as above.
 | --- | --- |
 | Marketing / client site | code-polish, extract-reusable-primitives, git-commit-messages, git-commit-requires-approval, git-pull-requests, docs-feature-planning-spec, docs-roadmap-notes, same-import-upgrade-path, design-taste, design-interface-polish, website-motion, marketing-copywriting, marketing-seo-audit, website-nextjs-site-setup |
 | Full-stack dashboard | the git, docs and polish skills above, plus website-nextjs-dashboard-project-structure, -route-organization, -forms, the website-nextjs-fullstack-* skills, design-taste, design-interface-polish, website-motion, and the ORM's own skill (`prisma/skills`) |
-| Tool or CLI | code-polish, extract-reusable-primitives, the git and docs skills, same-import-upgrade-path; plus the tool's own agent skill if agents should use it |
+| Phone app | code-polish, extract-reusable-primitives, the git and docs skills, design-taste, design-interface-polish, website-motion (for its principles), app-mobile-ui |
+| Tool or CLI | code-polish, extract-reusable-primitives, the git and docs skills, same-import-upgrade-path, cli-terminal-ui; plus the tool's own agent skill if agents should use it |
 
 ### Writing skills for this playbook
 
@@ -175,6 +184,9 @@ with a lockfile, as above.
   auto-invocation), as the first Exceptions bullet, and in the domain
   README. RBAC, auth and server-side mutation patterns are never defaults
   for simple sites.
+- **Keep general skills neutral.** Read every rule against three unrelated
+  products. Reword or drop what only fits the project it came from, and take
+  examples from different fields (added 2026-12-11).
 - **Write for a cold agent.** Open with a checklist of physical actions,
   address the competing instinct explicitly ("avoid premature abstraction")
   with a test for which wins, and avoid terms the reader's codebase won't
@@ -202,6 +214,9 @@ with a lockfile, as above.
 | design-interface-polish | `make-interfaces-feel-better` (jakubkrehel) + the user's polish corrections | MIT, notice in the skill's README |
 | marketing-copywriting | `copywriting` (coreyhaines31/marketingskills) + the user's copy rules | MIT, notice in the skill's README |
 | marketing-seo-audit | `seo-audit` (coreyhaines31/marketingskills) + the sites' SEO baseline | MIT, notice in the skill's README |
+
+Added in December 2026, all own work: `app-mobile-ui`, `cli-terminal-ui`, and
+principles 17 to 19 of `website-motion`.
 
 ### Third-party skills deliberately not rebuilt
 

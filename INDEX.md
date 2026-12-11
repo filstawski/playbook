@@ -22,7 +22,7 @@ drop into a new project's `AGENTS.md`.
 
 | # | Category | Start with | Main skills |
 | --- | --- | --- | --- |
-| 1 | [UI/UX](guidelines/ui-ux/README.md) | [feedback-and-states](guidelines/ui-ux/feedback-and-states.md), [forms](guidelines/ui-ux/forms.md) | [website-motion](skills/website/website-motion/SKILL.md) |
+| 1 | [UI/UX](guidelines/ui-ux/README.md) | [feedback-and-states](guidelines/ui-ux/feedback-and-states.md), [forms](guidelines/ui-ux/forms.md) | [website-motion](skills/website/website-motion/SKILL.md), [app-mobile-ui](skills/app-mobile-ui/SKILL.md), [cli-terminal-ui](skills/cli-terminal-ui/SKILL.md) |
 | 2 | [Design guidelines](guidelines/design-guidelines/README.md) | [restraint-and-character](guidelines/design-guidelines/restraint-and-character.md), [color](guidelines/design-guidelines/color.md) | [design-taste](skills/design/design-taste/SKILL.md), [design-interface-polish](skills/design/design-interface-polish/SKILL.md) |
 | 3 | [Frontend](guidelines/frontend/README.md) | [components](guidelines/frontend/components.md), [nextjs-and-react](guidelines/frontend/nextjs-and-react.md) | [website-nextjs-*](skills/website/nextjs/README.md), [extract-reusable-primitives](skills/extract-reusable-primitives/SKILL.md) |
 | 4 | [Backend](guidelines/backend/README.md) | [architecture](guidelines/backend/architecture.md), [auth-and-permissions](guidelines/backend/auth-and-permissions.md) | [website-nextjs-fullstack-*](skills/website/nextjs/README.md), [api/*](skills/api/README.md) |
@@ -44,6 +44,8 @@ drop into a new project's `AGENTS.md`.
 | Start a new marketing or client site | [website-nextjs-site-setup](skills/website/nextjs/website-nextjs-site-setup/SKILL.md) → [design-taste](skills/design/design-taste/SKILL.md) → [marketing-copywriting](skills/marketing/marketing-copywriting/SKILL.md) → [marketing-seo-audit](skills/marketing/marketing-seo-audit/SKILL.md) |
 | Start a full-stack dashboard app | [web-stack](guidelines/stacks/web-stack.md) → [website-nextjs-fullstack-layered-architecture](skills/website/nextjs/website-nextjs-fullstack-layered-architecture/SKILL.md) → [backend/](guidelines/backend/README.md) |
 | Build or change UI | [frontend/components](guidelines/frontend/components.md) → [ui-ux/](guidelines/ui-ux/README.md) → [website-motion](skills/website/website-motion/SKILL.md) → [design-interface-polish](skills/design/design-interface-polish/SKILL.md) |
+| Design or build a phone app | [design-taste](skills/design/design-taste/SKILL.md) → [app-mobile-ui](skills/app-mobile-ui/SKILL.md) → [website-motion](skills/website/website-motion/SKILL.md) (principles) |
+| Build or change a command-line tool | [cli-terminal-ui](skills/cli-terminal-ui/SKILL.md) |
 | Plan a feature | [docs-feature-planning-spec](skills/docs/docs-feature-planning-spec/SKILL.md), [agent-workflow § Concept before code](guidelines/working-with-agents/agent-workflow.md) |
 | Get a change ready to commit | [code-polish](skills/code-polish/SKILL.md) → [commits](guidelines/version-control/commits.md) → [git-pull-requests](skills/git/git-pull-requests/SKILL.md) |
 | Show a branch to the user or a client | [deploy-preview-with-deployer](skills/deploy/deploy-preview-with-deployer/SKILL.md) |
